@@ -1,0 +1,89 @@
+body{
+    background-color: black;
+}
+.cuerpo{
+    background-color: black;
+    padding: 5px;
+    height: 730px;
+    width: 1535px;
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: 1fr 6fr 1fr;
+    grid-template-rows: 1fr 1fr 5fr 1fr;
+    grid-template-areas: "logo1 nav logo2"
+                         "header header header"
+                         "publi1 contenido publi2"
+                         "footer footer footer";
+}
+
+
+.logo1{
+    background-color: rgb(244, 189, 149);
+    grid-area: logo1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo2{
+    background-color: rgb(244, 189, 149);
+    grid-area: logo2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.nav{
+    background-color: rgb(244, 189, 149);
+    grid-area: nav;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.header{
+    background-color: rgb(244, 189, 149);
+    grid-area: header;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.titulo{
+    color: black;
+    font-size: 50px;
+    font-style: italic;
+    text-shadow: 5px 5px 10px rgb(255, 0, 0);
+}
+
+
+.publi1{
+    background-color: rgb(244, 189, 149);
+    grid-area: publi1;
+}
+.publi2{
+    background-color: rgb(244, 189, 149);
+    grid-area: publi2;
+}
+.contenido{
+    background-image: url(../imgs/Nubes.gif);
+    background-position: center center;
+    background-size: cover;
+    grid-area: contenido;
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.footer{
+    background-color: rgb(244, 189, 149);
+    grid-area: footer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-style: italic;
+    text-shadow: 5px 5px 10px black;
+    font-size: 30px;
+}
